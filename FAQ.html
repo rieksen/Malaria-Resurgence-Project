@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Survey — Malaria Resurgence Project</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo-wrap">
+      <img src="images/logo2.jpg" alt="Malaria Resurgence Project" class="nav-logo-img">
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contacts.html">Contact</a>
+      <a href="FAQ.html" class="active">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="FAQ.html" class="btn-register">Register</a>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <span class="section-label light">Community Survey</span>
+    <h1>Register <em>With Us</em></h1>
+    <p>Help us understand the malaria situation in your community. Your data drives change.</p>
+  </section>
+
+  <section class="survey-section">
+    <div class="survey-banner">
+      <img src="images/image3.jpg" alt="Fight against Malaria" class="survey-banner-img">
+      <img src="images/image 4.webp" alt="Malaria in Africa" class="survey-banner-img">
+    </div>
+    <form class="survey-form">
+      
+      <!-- BIO DATA -->
+      <div class="form-block">
+        <div class="form-block-header">
+          <span class="form-step">01</span>
+          <h2>Your Information</h2>
+        </div>
+        <div class="form-row two-col">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name">
+          </div>
+          <div class="form-group">
+            <label>Age</label>
+            <input type="number" placeholder="Your age">
+          </div>
+        </div>
+        <div class="form-row two-col">
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="your@email.com">
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="+256 ...">
+          </div>
+        </div>
+      </div>
+
+      <!-- GENDER -->
+      <div class="form-block">
+        <div class="form-block-header">
+          <span class="form-step">02</span>
+          <h2>Gender</h2>
+        </div>
+        <div class="radio-group">
+          <label class="radio-card">
+            <input type="radio" name="gender" value="female">
+            <span class="radio-label">Female</span>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="gender" value="male">
+            <span class="radio-label">Male</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- LAST MALARIA -->
+      <div class="form-block">
+        <div class="form-block-header">
+          <span class="form-step">03</span>
+          <h2>Last time you had malaria</h2>
+        </div>
+        <div class="checkbox-group">
+          <label class="check-card">
+            <input type="checkbox" name="malaria_time" value="yesterday">
+            <span>Yesterday</span>
+          </label>
+          <label class="check-card">
+            <input type="checkbox" name="malaria_time" value="week">
+            <span>One week ago</span>
+          </label>
+          <label class="check-card">
+            <input type="checkbox" name="malaria_time" value="month">
+            <span>One month ago</span>
+          </label>
+          <label class="check-card">
+            <input type="checkbox" name="malaria_time" value="year">
+            <span>One year ago</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- PREVENTION METHOD -->
+      <div class="form-block">
+        <div class="form-block-header">
+          <span class="form-step">04</span>
+          <h2>Prevention methods you use</h2>
+        </div>
+        <div class="checkbox-group">
+          <label class="check-card">
+            <input type="checkbox" name="prevention" value="net">
+            <span>Mosquito Net</span>
+          </label>
+          <label class="check-card">
+            <input type="checkbox" name="prevention" value="bushes">
+            <span>Clearing Bushes</span>
+          </label>
+          <label class="check-card">
+            <input type="checkbox" name="prevention" value="water">
+            <span>Draining Stagnant Water</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- RESPONSE TO SIGNS -->
+      <div class="form-block">
+        <div class="form-block-header">
+          <span class="form-step">05</span>
+          <h2>When you get malaria signs, you:</h2>
+        </div>
+        <div class="radio-group">
+          <label class="radio-card">
+            <input type="radio" name="response" value="hospital">
+            <span class="radio-label">Go to a Hospital</span>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="response" value="home">
+            <span class="radio-label">Stay Home</span>
+          </label>
+        </div>
+      </div>
+
+      <button type="submit" class="btn-primary full-width submit-btn">Submit Survey</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <img src="images/logo2.jpg" alt="MRP" class="footer-logo-img">
+      <span>Malaria Resurgence Project</span>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contacts.html">Contact</a>
+      <a href="FAQ.html">FAQ / Survey</a>
+    </div>
+    <div class="footer-contact">
+      <a href="mailto:support@fight_malaria26.com">support@fight_malaria26.com</a>
+      <a href="tel:+256776533271">+256 776 533 271</a>
+    </div>
+  </footer>
+
+</body>
+</html>
